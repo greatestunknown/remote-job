@@ -24,7 +24,6 @@ h1, h2 { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; lett
 h1 em, h2 em { color: var(--gold); font-weight: 400; }
 .container { width: min(1240px, calc(100% - 104px)); margin-inline: auto; }
 .topline { display: flex; justify-content: space-between; gap: 20px; padding: 10px max(52px, calc((100% - 1240px) / 2)); background: var(--gold); color: var(--navy-deep); font-size: 12px; font-weight: 800; letter-spacing: .15em; }
-.topline span span { margin-left: 5px; }
 .site-header { position: relative; z-index: 2; background: var(--paper); }
 .header-inner { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
 .brand { display: inline-flex; align-items: center; gap: 11px; color: var(--navy); font-size: 22px; font-weight: 800; letter-spacing: -.06em; white-space: nowrap; }
@@ -33,7 +32,6 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
 .main-nav { display: flex; gap: 35px; color: #43516c; font-size: 16px; font-weight: 700; }
 .main-nav a:hover, .footer a:hover { color: var(--orange); }
 .header-cta { padding: 12px 0; border-bottom: 2px solid var(--orange); color: var(--navy); font-size: 16px; font-weight: 800; }
-.header-cta span { margin-left: 18px; color: var(--orange); }
 .hero { position: relative; overflow: hidden; background: var(--navy); color: var(--white); }
 .hero::before { position: absolute; top: -270px; left: 47%; width: 590px; height: 590px; border: 1px solid #ffffff20; border-radius: 50%; content: ""; }
 .hero-layout { position: relative; display: grid; grid-template-columns: 1fr .92fr; gap: 70px; align-items: center; min-height: 625px; padding-block: 55px 64px; }
@@ -102,7 +100,6 @@ h1 { margin: 27px 0 22px; font-size: clamp(68px, 8.1vw, 112px); line-height: .93
 .step-number { color: var(--orange); font: 31px/1 "DM Serif Display", Georgia, serif; }
 .step h3 { margin: 34px 0 8px; color: var(--navy); font-size: 17px; }
 .step p { max-width: 290px; margin: 0; color: var(--muted); font-size: 15px; line-height: 1.8; }
-.step-arrow { align-self: flex-end; margin-top: auto; color: var(--orange); font-size: 16px; }
 .opportunities { background: var(--white); }
 .opportunity-layout { display: grid; grid-template-columns: 1.05fr .95fr; gap: 95px; align-items: center; }
 .opportunity-visual { position: relative; min-height: 440px; padding: 0 32px 32px 0; }
