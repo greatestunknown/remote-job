@@ -16,7 +16,7 @@ Visit `http://localhost:8000`.
 
 ## Configure WhatsApp
 
-In `script.js`, set `whatsappNumber` to the complete international number as digits only (for example, `15551234567`). Use the actual number registered with WhatsApp, without `+`, spaces, or punctuation. The number is public in the browser, so do not put credentials or other secrets in this file. Until a valid-looking number is configured, the contact panel displays a coming-soon message instead of a link. Confirm that the number is correct and can receive messages before publishing.
+In `index.html`, update the `href` of the `contact-toggle` link with the WhatsApp number in international format, digits only (for example, `https://wa.me/15551234567`). Use the number registered with WhatsApp, without `+`, spaces, or punctuation. The number is public in the browser. Confirm that it is correct and can receive messages before publishing.
 
 ## GitHub and hosting
 
